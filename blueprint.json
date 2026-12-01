@@ -5,6 +5,7 @@
   "shortName": "NFSU",
   "description": "Dedicated Server Emulator for Need for Speed: Underground (HarpyWar nfsuserver)",
   "game": "nfsu",
+  "gameName": "Need for Speed: Underground (2003)",
   "icon": "icon.png",
   "author": { "name": "lightbullet92" },
   "version": "1.0.1",
